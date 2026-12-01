@@ -1,5 +1,13 @@
 # S1 Gateway – Creation of Three Azure Virtual Machines
 
+## Status Update
+
+Requirements for all three S1 Gateway virtual machines have been consolidated into a single specification covering VM names, Azure networking, subnet details, VM sizing, disk configuration, software installation and access permissions.
+
+Acceptance criteria have also been updated to clearly define the expected deliverables.
+
+**Open item:** The subnet for `WSXPRODS1GW03` needs confirmation before provisioning.
+
 ## 1. Objective
 
 Request NEL ICT to provision three virtual machines for the S1 Gateway infrastructure under the LDS-Wessex-Production subscription.
