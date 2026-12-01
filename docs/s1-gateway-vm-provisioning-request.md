@@ -79,3 +79,21 @@ Install the following software on all three VMs:
 * Required network configuration completed.
 * Existing permissions replicated.
 * Confirmation of successful provisioning and access testing.
+
+## 8. Acceptance Criteria
+
+The following criteria must be met before this task can be considered complete:
+
+1. Three virtual machines must be provisioned with the agreed VM names:
+    * WSXPRODS1GW01
+    * WSXPRODS1GW02
+    * WSXPRODS1GW03
+2. All three VMs must be created in the LDS-Wessex-Production subscription.
+3. Each VM must be deployed in its designated virtual network and subnet.
+4. The agreed VM SKU (`Standard_D4ads_v5`), AMD processor, 4 vCPUs and 16 GB RAM must be configured.
+5. Each VM must have a 1 TB OS disk and a 2 TB data disk.
+6. The agreed Windows operating system (Windows 11) must be installed.
+7. Standard NEL ICT software and S1 Gateway software must be installed.
+8. Existing permissions and access configurations from ISLPRODS1GW01 must be replicated.
+9. Access must be granted to the agreed list of users.
+10. ICT must complete provisioning, validate connectivity and confirm successful handover to the requesting team.
